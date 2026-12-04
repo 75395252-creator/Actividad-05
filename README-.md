@@ -20,9 +20,9 @@ Aplicar técnicas de aprendizaje automático no supervisado —**Clustering Jer�
 
 | Archivo | Descripción |
 | :--- | :--- |
-| `Gruber_GRUPAL_item(a).ipynb` | **Clustering jerárquico** sobre el dataset *20 Newsgroups*, comparando tres criterios de *linkage* (`ward`, `average` con coseno y `complete` con coseno). |
-| `Gruber_GRUPAL_item(b).ipynb` | Sistema de reconocimiento facial basado en **Eigenfaces (PCA)** sobre el dataset *Olivetti Faces*, evaluado con clasificadores clásicos (`k-NN` y `SVM`). |
-| `Gruber_GRUPAL_item(c)_2.ipynb` | Sistema de recomendación de artículos similares mediante **NMF** y **similitud de coseno** sobre *20 Newsgroups*. |
+| `GRUPAL_item(a).ipynb` | **Clustering jerárquico** sobre el dataset *20 Newsgroups*, comparando tres criterios de *linkage* (`ward`, `average` con coseno y `complete` con coseno). |
+| `GRUPAL_item(b).ipynb` | Sistema de reconocimiento facial basado en **Eigenfaces (PCA)** sobre el dataset *Olivetti Faces*, evaluado con clasificadores clásicos (`k-NN` y `SVM`). |
+| `GRUPAL_item(c)_2.ipynb` | Sistema de recomendación de artículos similares mediante **NMF** y **similitud de coseno** sobre *20 Newsgroups*. |
 | `GRUPAL_PCA_NFM_final.pdf` | Informe técnico completo con metodología, tablas comparativas, visualizaciones, hallazgos y enlace al video explicativo. |
 
 ---
